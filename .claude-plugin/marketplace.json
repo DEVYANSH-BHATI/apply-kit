@@ -1,13 +1,14 @@
 {
   "name": "apply-kit",
   "owner": {
-    "name": "Dhruv Prajapati"
+    "name": "Dhruv Prajapati",
+    "url": "https://github.com/DhruvPrajapati4/apply-kit"
   },
   "description": "Marketplace hosting the apply-kit resume-tailoring plugin.",
   "plugins": [
     {
       "name": "apply-kit",
-      "source": ".",
+      "source": "./",
       "description": "Find live job openings from company ATS boards, tailor your LaTeX resume to a posting, render a PDF that never outgrows your master resume, draft the application's written answers, and prepare the submission for your confirmation."
     }
   ]
